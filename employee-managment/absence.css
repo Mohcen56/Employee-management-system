@@ -1,0 +1,75 @@
+/* Layout */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Card Styles */
+.form-section, .history-section, .absence-history {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* Section Title */
+.section-title {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* Absence Cards */
+.absence-card {
+    background: #f8f9fa;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    border-left: 4px solid #ddd;
+}
+
+.absence-card.pending { border-left-color: #f39c12; }
+.absence-card.approved { border-left-color: #27ae60; }
+.absence-card.rejected { border-left-color: #e74c3c; }
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.status-pending { background: #ffeaa7; color: #d35400; }
+.status-approved { background: #55efc4; color: #27ae60; }
+.status-rejected { background: #fab1a0; color: #c0392b; }
+
+/* Buttons */
+.approve-btn, .reject-btn {
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.approve-btn { background-color: #27ae60; }
+.reject-btn { background-color: #e74c3c; }
+
+/* Text Styles */
+.absence-date {
+    color: #666;
+    font-size: 0.9em;
+}
+
+.absence-details {
+    margin: 10px 0;
+}
+
+.absence-details p {
+    margin: 5px 0;
+}

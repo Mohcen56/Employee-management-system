@@ -1,0 +1,168 @@
+[09-Jan-2025 15:38:32 Europe/Berlin] Raw POST data received: Array
+(
+    [action] => add_employee
+    [employee_id] => 6577
+    [employee_name] => mogen
+    [email] => mohcen@gmail.com
+    [password] => 1234
+    [mobile_number] => 05355235640
+    [gender] => male
+    [department] => it
+    [bank_account_number] => 122344
+    [status] => 0
+    [current_address] => gegqg
+)
+
+[09-Jan-2025 15:38:32 Europe/Berlin] Processing data for insert: Array
+(
+    [employee_id] => 6577
+    [name] => mogen
+    [email] => mohcen@gmail.com
+    [department] => it
+)
+
+[09-Jan-2025 15:38:32 Europe/Berlin] SQL Query: INSERT INTO Employee (
+                    Employee_id, Name, Current_address, Mobile_number,
+                    Gender, Email, DOB, Joining_date, department,
+                    Password, Roles, Status, 
+                    Bank_account_number, Created_date, Modified_date
+                ) VALUES (
+                    :employee_id, :employee_name, :current_address, :mobile_number,
+                    :gender, :email, :dob, :joining_date, :department,
+                    :password, :roles, :status, 
+                    :bank_account_number, :created_date, :modified_date
+                )
+[09-Jan-2025 15:38:32 Europe/Berlin] Parameters for query: Array
+(
+    [:employee_id] => 6577
+    [:employee_name] => mogen
+    [:current_address] => gegqg
+    [:mobile_number] => 05355235640
+    [:gender] => male
+    [:email] => mohcen@gmail.com
+    [:dob] => 2025-01-09
+    [:joining_date] => 2025-01-09
+    [:department] => it
+    [:password] => $2y$10$VeJlHwQbmuz476jyo/ibT.WGzFE3E0Asc01/yuBCEPgu6IZLcxgCK
+    [:roles] => employee
+    [:status] => 0
+    [:bank_account_number] => 122344
+    [:created_date] => 2025-01-09
+    [:modified_date] => 2025-01-09
+)
+
+[09-Jan-2025 15:38:32 Europe/Berlin] Error in submission: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'department' in 'field list'
+[09-Jan-2025 15:38:32 Europe/Berlin] Stack trace: #0 C:\xampp\htdocs\employee-managment\employee-managment\admin-add__employee.php(90): PDOStatement->execute(Array)
+#1 {main}
+[09-Jan-2025 15:39:36 Europe/Berlin] Raw POST data received: Array
+(
+    [action] => add_employee
+    [employee_id] => 6577
+    [employee_name] => mogen
+    [email] => mohcen@gmail.com
+    [password] => 1234
+    [mobile_number] => 05355235640
+    [gender] => male
+    [department] => it
+    [bank_account_number] => 122344
+    [status] => 0
+    [current_address] => gegqg
+)
+
+[09-Jan-2025 15:39:37 Europe/Berlin] Processing data for insert: Array
+(
+    [employee_id] => 6577
+    [name] => mogen
+    [email] => mohcen@gmail.com
+    [department] => it
+)
+
+[09-Jan-2025 15:39:37 Europe/Berlin] SQL Query: INSERT INTO Employee (
+                    Employee_id, Name, Current_address, Mobile_number,
+                    Gender, Email, DOB, Joining_date, department,
+                    Password, Roles, Status, 
+                    Bank_account_number, Created_date, Modified_date
+                ) VALUES (
+                    :employee_id, :employee_name, :current_address, :mobile_number,
+                    :gender, :email, :dob, :joining_date, :department,
+                    :password, :roles, :status, 
+                    :bank_account_number, :created_date, :modified_date
+                )
+[09-Jan-2025 15:39:37 Europe/Berlin] Parameters for query: Array
+(
+    [:employee_id] => 6577
+    [:employee_name] => mogen
+    [:current_address] => gegqg
+    [:mobile_number] => 05355235640
+    [:gender] => male
+    [:email] => mohcen@gmail.com
+    [:dob] => 2025-01-09
+    [:joining_date] => 2025-01-09
+    [:department] => it
+    [:password] => $2y$10$l.eQjFz/58sAHuhhUnh9UOW.HoW9s4PS7jI1FIA6vSYKDvwRLugk.
+    [:roles] => employee
+    [:status] => 0
+    [:bank_account_number] => 122344
+    [:created_date] => 2025-01-09
+    [:modified_date] => 2025-01-09
+)
+
+[09-Jan-2025 15:39:37 Europe/Berlin] Error in submission: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'department' in 'field list'
+[09-Jan-2025 15:39:37 Europe/Berlin] Stack trace: #0 C:\xampp\htdocs\employee-managment\employee-managment\admin-add__employee.php(90): PDOStatement->execute(Array)
+#1 {main}
+[09-Jan-2025 15:39:47 Europe/Berlin] Raw POST data received: Array
+(
+    [action] => add_employee
+    [employee_id] => 6577
+    [employee_name] => mogen
+    [email] => mohcen@gmail.com
+    [password] => 1234
+    [mobile_number] => 05355235640
+    [gender] => male
+    [department] => it
+    [bank_account_number] => 122344
+    [status] => 0
+    [current_address] => gegqg
+)
+
+[09-Jan-2025 15:39:47 Europe/Berlin] Processing data for insert: Array
+(
+    [employee_id] => 6577
+    [name] => mogen
+    [email] => mohcen@gmail.com
+    [department] => it
+)
+
+[09-Jan-2025 15:39:47 Europe/Berlin] SQL Query: INSERT INTO Employee (
+                    Employee_id, Name, Current_address, Mobile_number,
+                    Gender, Email, DOB, Joining_date, department,
+                    Password, Roles, Status, 
+                    Bank_account_number, Created_date, Modified_date
+                ) VALUES (
+                    :employee_id, :employee_name, :current_address, :mobile_number,
+                    :gender, :email, :dob, :joining_date, :department,
+                    :password, :roles, :status, 
+                    :bank_account_number, :created_date, :modified_date
+                )
+[09-Jan-2025 15:39:47 Europe/Berlin] Parameters for query: Array
+(
+    [:employee_id] => 6577
+    [:employee_name] => mogen
+    [:current_address] => gegqg
+    [:mobile_number] => 05355235640
+    [:gender] => male
+    [:email] => mohcen@gmail.com
+    [:dob] => 2025-01-09
+    [:joining_date] => 2025-01-09
+    [:department] => it
+    [:password] => $2y$10$WhcCOhFvoShNv4t1pfTpQuymbPh8cSl3iawgffCZbspdboEb4LeP.
+    [:roles] => employee
+    [:status] => 0
+    [:bank_account_number] => 122344
+    [:created_date] => 2025-01-09
+    [:modified_date] => 2025-01-09
+)
+
+[09-Jan-2025 15:39:47 Europe/Berlin] Error in submission: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'department' in 'field list'
+[09-Jan-2025 15:39:47 Europe/Berlin] Stack trace: #0 C:\xampp\htdocs\employee-managment\employee-managment\admin-add__employee.php(90): PDOStatement->execute(Array)
+#1 {main}
